@@ -74,7 +74,7 @@ function App() {
               <span className="badge-icon">👋</span> Assalomu alaykum!
             </div>
             <h1 className="delay-2">
-              Men <span className="text-gradient">Saidakbar</span>man
+              Men <span className="text-gradient">Saidakbar</span>
             </h1>
             <p className="hero-subtitle delay-3">
               Fullstack Dasturchi | 1.5 yillik tajriba
